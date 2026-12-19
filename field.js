@@ -44,8 +44,9 @@
     ctx.clearRect(0, 0, w, h);
     const ox = (t * 0.006) % A, oy = (t * 0.0025) % (A * 1.732);
     const helicity = Math.PI / 2 + 0.35 * Math.sin(t * 0.0004);   // Bloch-type, gently breathing
-    const up = [31, 78, 158];     // m_z = +1
-    const down = [15, 163, 127];   // m_z = -1
+    const dark = document.documentElement.dataset.theme === "dark";
+    const up = dark ? [126, 166, 255] : [31, 78, 158];     // m_z = +1
+    const down = dark ? [63, 211, 167] : [15, 163, 127];   // m_z = -1
     ctx.lineCap = "round";
     for (let y = STEP / 2; y < h + STEP; y += STEP) {
       for (let x = STEP / 2; x < w + STEP; x += STEP) {
@@ -90,6 +91,7 @@
   hero.addEventListener("pointerleave", () => { pointer = null; if (still.matches) draw(); });
   new ResizeObserver(resize).observe(canvas);
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(canvas);
+  window.addEventListener("themechange", draw);
   resize();
   frame = requestAnimationFrame(tick);
 })();
