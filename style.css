@@ -27,8 +27,10 @@ h3.sub{margin:28px 0 10px;color:var(--accent2);font-size:15px}
 .papers li{margin:0 0 12px}
 .papers span{display:block;color:var(--muted);font-size:14px}
 .timeline{list-style:none;padding:0;margin:0}
-.timeline li{padding:6px 0}
-.timeline b{display:inline-block;min-width:7.5em;color:var(--accent2)}
+.timeline li{display:flex;align-items:center;gap:14px;padding:7px 0}
+.timeline b{flex:none;min-width:6.5em;color:var(--accent2)}
+.logo{flex:none;width:40px;height:40px;border-radius:10px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.logo img{width:36px;height:36px;object-fit:contain}
 .hobbies{list-style:none;padding:0;margin:0;display:grid;gap:14px}
 .hobbies li{display:flex;gap:14px;align-items:flex-start}
 .hobbies p{margin:2px 0 0;color:var(--muted);font-size:15px}
@@ -36,7 +38,7 @@ h3.sub{margin:28px 0 10px;color:var(--accent2);font-size:15px}
 .joke{margin:40px 0;padding:20px 22px;border-left:3px solid var(--accent2);background:color-mix(in srgb,var(--accent2) 6%,var(--paper));border-radius:0 10px 10px 0}
 .joke p{margin:0 0 10px}.joke p:last-child{margin:0}
 footer{padding:28px 20px 48px;color:var(--muted);font-size:14px}
-@media (max-width:560px){.grid{grid-template-columns:1fr}.timeline b{display:block}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}.timeline li{align-items:flex-start}.timeline b{display:block;min-width:0}.timeline li>span:last-child{flex:1}}
 .joke code{font:15px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--line);padding:1px 5px;border-radius:4px}
 
 /* Hero with the skyrmion field */
