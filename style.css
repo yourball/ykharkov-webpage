@@ -1,4 +1,4 @@
-:root{--paper:#fbfaf6;--ink:#1b1d26;--muted:#62656f;--line:#e4e1d8;--accent:#1f4e9e;--accent2:#0fa37f;--card:#ffffff}
+:root{--paper:#ffffff;--ink:#1b1d26;--muted:#62656f;--line:#e6e8ec;--accent:#1f4e9e;--accent2:#0fa37f;--card:#ffffff}
 @media (prefers-color-scheme:dark){:root{--paper:#14161c;--ink:#e8e8ec;--muted:#a0a3ad;--line:#2a2d36;--accent:#7ea6ff;--accent2:#3fd3a7;--card:#1b1e26}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -33,7 +33,7 @@ h3.sub{margin:28px 0 10px;color:var(--accent2);font-size:15px}
 .hobbies li{display:flex;gap:14px;align-items:flex-start}
 .hobbies p{margin:2px 0 0;color:var(--muted);font-size:15px}
 .icon{font-size:26px;line-height:1;width:36px;text-align:center}
-.joke{margin:40px 0;padding:20px 22px;border-left:3px solid var(--accent2);background:var(--card);border-radius:0 10px 10px 0}
+.joke{margin:40px 0;padding:20px 22px;border-left:3px solid var(--accent2);background:color-mix(in srgb,var(--accent2) 6%,var(--paper));border-radius:0 10px 10px 0}
 .joke p{margin:0 0 10px}.joke p:last-child{margin:0}
 footer{padding:28px 20px 48px;color:var(--muted);font-size:14px}
 @media (max-width:560px){.grid{grid-template-columns:1fr}.timeline b{display:block}}
