@@ -6,7 +6,6 @@
   const ctx = canvas && canvas.getContext("2d");
   if (!ctx) return;
   const still = matchMedia("(prefers-reduced-motion: reduce)");
-  const dark = matchMedia("(prefers-color-scheme: dark)");
   const STEP = 18, R = 64;               // grid spacing and skyrmion radius (CSS px)
   const A = 2 * R * 1.02;                // triangular lattice constant
   let w = 0, h = 0, t = 0, last = 0, frame = 0, visible = true;
@@ -45,8 +44,8 @@
     ctx.clearRect(0, 0, w, h);
     const ox = (t * 0.006) % A, oy = (t * 0.0025) % (A * 1.732);
     const helicity = Math.PI / 2 + 0.35 * Math.sin(t * 0.0004);   // Bloch-type, gently breathing
-    const up = dark.matches ? [126, 166, 255] : [31, 78, 158];     // m_z = +1
-    const down = dark.matches ? [63, 211, 167] : [15, 163, 127];   // m_z = -1
+    const up = [31, 78, 158];     // m_z = +1
+    const down = [15, 163, 127];   // m_z = -1
     ctx.lineCap = "round";
     for (let y = STEP / 2; y < h + STEP; y += STEP) {
       for (let x = STEP / 2; x < w + STEP; x += STEP) {
@@ -91,7 +90,6 @@
   hero.addEventListener("pointerleave", () => { pointer = null; if (still.matches) draw(); });
   new ResizeObserver(resize).observe(canvas);
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(canvas);
-  dark.addEventListener("change", draw);
   resize();
   frame = requestAnimationFrame(tick);
 })();
