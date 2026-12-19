@@ -37,3 +37,4 @@ h3.sub{margin:28px 0 10px;color:var(--accent2);font-size:15px}
 .joke p{margin:0 0 10px}.joke p:last-child{margin:0}
 footer{padding:28px 20px 48px;color:var(--muted);font-size:14px}
 @media (max-width:560px){.grid{grid-template-columns:1fr}.hero{padding-top:48px}.timeline b{display:block}}
+.joke code{font:15px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--line);padding:1px 5px;border-radius:4px}
