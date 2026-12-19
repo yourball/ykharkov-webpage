@@ -1,0 +1,39 @@
+:root{--paper:#fbfaf6;--ink:#1b1d26;--muted:#62656f;--line:#e4e1d8;--accent:#1f4e9e;--accent2:#0fa37f;--card:#ffffff}
+@media (prefers-color-scheme:dark){:root{--paper:#14161c;--ink:#e8e8ec;--muted:#a0a3ad;--line:#2a2d36;--accent:#7ea6ff;--accent2:#3fd3a7;--card:#1b1e26}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Avenir Next","Segoe UI",Roboto,sans-serif}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
+a:hover{border-bottom-color:currentColor}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.hero{padding:72px 20px 40px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 8px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);font-weight:600}
+h1{margin:0 0 16px;font-size:clamp(36px,6vw,56px);line-height:1.05;letter-spacing:-.02em}
+.lede{font-size:19px;max-width:44em;margin:0 0 24px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:15px;background:var(--card)}
+.links a:hover{border-color:var(--accent)}
+section{padding:40px 0;border-bottom:1px solid var(--line)}
+h2{margin:0 0 20px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h3{margin:0 0 6px;font-size:17px}
+h3.sub{margin:28px 0 10px;color:var(--accent2);font-size:15px}
+.plain{list-style:none;padding:0;margin:0}
+.plain li{margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.note{color:var(--muted);margin:0}
+.papers{margin:0;padding-left:1.4em}
+.papers li{margin:0 0 12px}
+.papers span{display:block;color:var(--muted);font-size:14px}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{padding:6px 0}
+.timeline b{display:inline-block;min-width:7.5em;color:var(--accent2)}
+.hobbies{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.hobbies li{display:flex;gap:14px;align-items:flex-start}
+.hobbies p{margin:2px 0 0;color:var(--muted);font-size:15px}
+.icon{font-size:26px;line-height:1;width:36px;text-align:center}
+.joke{margin:40px 0;padding:20px 22px;border-left:3px solid var(--accent2);background:var(--card);border-radius:0 10px 10px 0}
+.joke p{margin:0 0 10px}.joke p:last-child{margin:0}
+footer{padding:28px 20px 48px;color:var(--muted);font-size:14px}
+@media (max-width:560px){.hero{padding-top:48px}.timeline b{display:block}}
