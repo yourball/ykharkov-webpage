@@ -35,11 +35,8 @@ h3.sub{margin:28px 0 10px;color:var(--accent2);font-size:15px}
 .hobbies li{display:flex;gap:14px;align-items:flex-start}
 .hobbies p{margin:2px 0 0;color:var(--muted);font-size:15px}
 .icon{font-size:26px;line-height:1;width:36px;text-align:center}
-.joke{margin:40px 0;padding:20px 22px;border-left:3px solid var(--accent2);background:color-mix(in srgb,var(--accent2) 6%,var(--paper));border-radius:0 10px 10px 0}
-.joke p{margin:0 0 10px}.joke p:last-child{margin:0}
 footer{padding:28px 20px 48px;color:var(--muted);font-size:14px}
 @media (max-width:560px){.grid{grid-template-columns:1fr}.timeline li{align-items:flex-start}.timeline b{display:block;min-width:0}.timeline li>span:last-child{flex:1}}
-.joke code{font:15px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--line);padding:1px 5px;border-radius:4px}
 
 /* Hero with the skyrmion field */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(1200px 500px at 85% 10%,color-mix(in srgb,var(--accent2) 9%,transparent),transparent 70%),var(--paper)}
